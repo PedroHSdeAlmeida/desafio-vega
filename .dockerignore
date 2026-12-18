@@ -1,0 +1,7 @@
+target/
+.git/
+.idea/
+.vscode/
+.maven-cache/
+.env
+*.log
